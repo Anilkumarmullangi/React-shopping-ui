@@ -1,38 +1,81 @@
-.App {
-  text-align: center;
-}
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+*{
+  margin: 0px;
+  padding:0px;
+  box-sizing:border-box;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+body{
+  border:5px rgb(194, 97, 27);
+}
+.headerSection{
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  justify-content: space-between;
+  padding:10px;
+  background-color: cadetblue;
+  color:whitesmoke;
+  padding-top: 20px;
+}
+.center ul li{
+  list-style: none;
+  display: inline-flex;
+  margin:0px 10px;
+}
+.left{
+  flex:4;
+  /* border:1px solid black; */
+}
+.center{
+  flex:4;
+  /* border: 1px solid black; */
+}
+.search{
+  flex:4;
+  /* border: 1px solid black; */
+  
+}
+.search input{
+  padding:10px;
+  width:25rem;
+  border-radius: 7px;
+  margin-left: -50px;
 }
 
-.App-link {
-  color: #61dafb;
+.right{
+  flex:4;
+  /* border: 1px solid black; */
 }
+.title{
+  font-size: small;
+}
+.right{
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 10px;
+}
+.bannerBox img{
+    width:100%;
+}
+.bannerBox{
+  margin:10px 0px;
+}
+.menImages{
+  display: flex;
+  gap:10px;
+}
+.menImages img{
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  width: 300px;
+  height:300px;
+}
+.womenImages{
+  display: flex;
+}
+.womenImage img{
+  width: 300px;
+  height:300px;
+}
+.footerSection img{
+  display: 100%;
 }
